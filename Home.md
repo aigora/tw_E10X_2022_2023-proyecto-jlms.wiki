@@ -102,4 +102,4 @@ Esta función está explicada en el código.
 ![Wiki_14](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/9f6ba276-7504-4c15-9631-30be7cf325af)
 
 A enumerar_meses se le añade una cadena de caracteres.
-Va comparando usando la función 'comparar_cadenas' la cadena con los meses del año devolviendo su respectivo número cuando coinciden
+Va comparando usando la función 'comparar_cadenas' la cadena con los meses del año devolviendo su respectivo número cuando coinciden.
