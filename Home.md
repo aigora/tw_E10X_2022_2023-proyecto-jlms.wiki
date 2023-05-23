@@ -81,5 +81,25 @@ Devuelve el número de dígitos enteros del número estudiado.
 
 #Comparar_cadenas
 
-![Wiki_10](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/e24fee32-f5b1-4cef-9adf-b24961fb64f6)
+![Wiki_10](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/e53a06fa-4b5a-4af8-8365-63eac9a44654)
 
+A comparar_cadenas se le añaden dos cadenas de caracteres a comparar (Otra opción al uso de esta función es la librería string.h).
+Los bucles paran si llegan al final de la cadena. Con esto sabemos cual es la más larga (para evitar errores de que una sea igual que la otra pero una termina y otra contiene aun más caracteres).
+
+![Wiki_11](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/cc3d95e3-4035-40db-8abb-13e108b0998e)
+
+Los bucles comparan cada caracter de las cadenas. Si alguno es diferente prara devolviendo un 0 (diferentes), si termina la cadena más larga devuelve un 1 (iguales).
+
+#Guardian_2
+
+![Wiki_12](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/3e9cdfaf-36f4-4c19-9dc0-fa04b9c6dafa)
+![Wiki_13](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/4c84dcea-33e7-45f5-9e26-82f31e9389c5)
+
+Esta función está explicada en el código.
+
+#Enumerar_meses
+
+![Wiki_14](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/9f6ba276-7504-4c15-9631-30be7cf325af)
+
+A enumerar_meses se le añade una cadena de caracteres.
+Va comparando usando la función 'comparar_cadenas' la cadena con los meses del año devolviendo su respectivo número cuando coinciden
