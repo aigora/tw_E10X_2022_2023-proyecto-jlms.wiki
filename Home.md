@@ -1,6 +1,7 @@
 ### JLMS
 
 Para este trabajo se ha empleado el archivo generación.csv que se encontraba en Moodel. Para el correcto estudio se ha convertido a un documento de texto(.txt), se han sustituido algunos espacios y se ha modificado algunos nombres de fuentes de energia para simplificarlos.
+Se ha empleado también el fichero palabras posibles que nos a permitido acotar las ordenes que el usuario podía introducir
 
 
 
