@@ -2,6 +2,8 @@
 
 Para este trabajo se ha empleado el archivo generación.csv que se encontraba en Moodel. Para el correcto estudio se ha convertido a un documento de texto(.txt), se han sustituido algunos espacios y se ha modificado algunos nombres de fuentes de energia para simplificarlos.
 
+
+
 En caso de escribir 'graficas' se ejecutarán estas lineas de codigo.
 (Señalar que cada vez que hagamos un input se ejecutará la función 'guardian_2' que lo contrastará pidiendonos que lo volvamos a escribir si no está dentro de la base de datos)
 
