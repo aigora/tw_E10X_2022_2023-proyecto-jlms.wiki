@@ -1,3 +1,10 @@
+### JLMS### 
+
+
+
+
+
+
 En caso de escribir 'graficas' se ejecutarán estas lineas de codigo.
 (Señalar que cada vez que hagamos un input se ejecutará la función 'guardian_2' que lo contrastará pidiendonos que lo volvamos a escribir si no está dentro de la base de datos)
 
