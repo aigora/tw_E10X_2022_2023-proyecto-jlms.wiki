@@ -154,9 +154,13 @@ Permite crear un nuevo fichero a través de datos introducidos por el usuario. P
 
 Su funcionamiento es similar a la función maximo, pero esta función lee el fichero y elimina las filas que no nos interesan. El programa necesita como dato la fila que queremos estudiar. Pero como esta ya viene asociada a con la fuente de energía que representa solo necesitaremos indicar la fuente que queremos estudiar y el programa ya seleccionara la fila correspondiente.
 
-# Maximo1 
+# Minimo2 
 
 Su funcionamiento es similar a la función minimo, pero esta función lee el fichero y elimina las filas que no nos interesan. El programa necesita como dato la fila que queremos estudiar. Pero como esta ya viene asociada a con la fuente de energía que representa solo necesitaremos indicar la fuente que queremos estudiar y el programa ya seleccionara la fila correspondiente.
+
+# Mediaglo2
+
+Su funcionamiento es similar a la función mediaglo, pero esta función lee el fichero y elimina las filas que no nos interesan. El programa necesita como dato la fila que queremos estudiar. Pero como esta ya viene asociada a con la fuente de energía que representa solo necesitaremos indicar la fuente que queremos estudiar y el programa ya seleccionara la fila correspondiente
 
 
 
