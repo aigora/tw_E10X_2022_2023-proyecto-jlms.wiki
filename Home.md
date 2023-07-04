@@ -20,23 +20,6 @@ Por último, nos pregunta si queremos repetir el proceso o finalizar.
 
 # Grafica
 
-![wiki_2](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/5af96842-6444-47e1-975f-287e3d454fb0)
-
-A gráfica se se añade una estructura tipo 'mes' con todos los datos y el intervalo de tiempo a estudiar.
-Se generan variables entre las que destacan los vectores 'variables' y 'todos'.
-Igualamos todos los componentes de 'todos' a 0 porque se sumará a si mismo.
-Se pide un input con la decisión del usuario.
-Se borra el contenido de la pantalla.
-
-![Wiki_3](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/41944e49-aaae-4c7a-ae6a-0156b4bcc37e)
-
-Este bucle guarda los datos del intervalo de tiempo deseado.
-Si hemos decidido 'todos' guardará cada tipo de generación (la suma de GW/h del intervalode meses) en cada componente del vector 'todos'.
-Si hemos decidido algun tipo de generación en especifico o 'total', se ejecutará la condición  deseada guardando los datos de cada mes en componente del vector 'variables'.
-Por últumo se ejecuta la función tabla con el vector 'variables' o 'todos' y su tamaño.
-
-# Tabla
-
 ![Wiki_4](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/135f24c0-6254-4fa8-ac30-7cb5ce8324f3)
 
 A tabla se le añade un vector con los datos a dibujar y su tamaño.
@@ -86,24 +69,6 @@ A digitos_numero se le añade el número a estudiar.
 EL bucle va dividiendo el número entre múltiplos de 10 finalizando cuando el cociente sea menor a 1.(Primero nos aseguramos que se ejecute una vez).
 Devuelve el número de dígitos enteros del número estudiado.
 
-# Comparar_cadenas
-
-![Wiki_10](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/e53a06fa-4b5a-4af8-8365-63eac9a44654)
-
-A comparar_cadenas se le añaden dos cadenas de caracteres a comparar (Otra opción al uso de esta función es la librería string.h).
-Los bucles paran si llegan al final de la cadena. Con esto sabemos cual es la más larga (para evitar errores de que una sea igual que la otra pero una termina y otra contiene aun más caracteres).
-
-![Wiki_11](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/cc3d95e3-4035-40db-8abb-13e108b0998e)
-
-Los bucles comparan cada caracter de las cadenas. Si alguno es diferente prara devolviendo un 0 (diferentes), si termina la cadena más larga devuelve un 1 (iguales).
-
-# Guardian_2
-
-![Wiki_12](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/3e9cdfaf-36f4-4c19-9dc0-fa04b9c6dafa)
-![Wiki_13](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/4c84dcea-33e7-45f5-9e26-82f31e9389c5)
-
-Esta función está explicada en el código.
-
 # Enumerar_meses
 
 ![Wiki_14](https://github.com/aigora/tw_E10X_2022_2023-proyecto-jlms/assets/79969677/9f6ba276-7504-4c15-9631-30be7cf325af)
@@ -123,13 +88,6 @@ Se emplea siempre que se quiere seleccionar un mes concreto. En función del mes
 
 Sirve para guardar variables que sean estructuras del tipo mes en punteros.
 
-# Maximo
-
-Calcula el valor máximo de un vector y guarda en un puntero la posición en la que este se encuentra.
-
-# Minimo
-
-Calcula el valor mínimo de un vector y guarda en un puntero la posición en la que este se encuentra
 
 # Obtener_palabra
 
@@ -163,5 +121,12 @@ Su funcionamiento es similar a la función minimo, pero esta función lee el fic
 
 Su funcionamiento es similar a la función mediaglo, pero esta función lee el fichero y elimina las filas que no nos interesan. El programa necesita como dato la fila que queremos estudiar. Pero como esta ya viene asociada a con la fuente de energía que representa solo necesitaremos indicar la fuente que queremos estudiar y el programa ya seleccionara la fila correspondiente
 
+# Immprime_energia
+
+Recibe un numero entero que corresponde al numero que ocupa en una lista la fuente de energía que se quiere estudiar. Esta cifra, a su vez, corresponde con la fila siguiente a la que la fuente seleccionada corresponde en el vector de estructuras.(Esto se debe a que la lista empieza por '1' y las coordenadas de los vectores por el '0'). Recibe también una estructura de tipo energía que es en la que nos basaremos para imprimir la fuente de energía seleccionada.
+
+La función crea un vector auxiliar(val[]) que será necesario par calcular el valor máximo, mínimo y medio, empleando las funciones maximo2, minmo2 y mediaglo2 respectivamente.
+
+Además el programa imprimirá por pantalla los valores de energia para cada mes de la fuente de energía seleccionada
 
 
